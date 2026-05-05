@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Mathematica temporary/cache files
+*.mx
+*.bak
+*.tmp
+*.nbp
+*.lock
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+
+# Optional generated outputs/data
+outputs/
+data/
